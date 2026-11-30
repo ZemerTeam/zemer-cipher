@@ -661,6 +661,7 @@
     "e7620c75": { "sig": "JA(25,6563,INPUT)", "nClass": "Mm", "sts": 20786, "aliases": ["fcdaf950"] },
     "83b9cc9b": { "sig": "JA(25,6563,INPUT)", "nClass": "Mm", "sts": 20786 },
     "509ace55": { "sig": "JA(25,6563,INPUT)", "nClass": "Mm", "sts": 20786 },
-    "e8468c4d": { "sig": "We(32,7392,INPUT)", "nClass": "Ve", "sts": 20787, "aliases": ["5f10f786"] }
+    "e8468c4d": { "sig": "We(32,7392,INPUT)", "nClass": "Ve", "sts": 20787, "aliases": ["5f10f786"] },
+    "52198420": { "sig": "We(32,7392,INPUT)", "nClass": "Ve", "sts": 20787 }
   }
 }
