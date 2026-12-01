@@ -667,6 +667,7 @@
     "4fc40426": { "sig": "Kl(32,7392,INPUT)", "nClass": "nn", "sts": 20787, "aliases": ["4739d51b"] },
     "21c1f4b5": { "sig": "Kl(32,7392,INPUT)", "nClass": "nn", "sts": 20787, "aliases": ["9fbcb480"] },
     "7c6eea4a": { "sig": "Kl(32,7392,INPUT)", "nClass": "nn", "sts": 20787 },
-    "dd41e5de": { "sig": "Kl(32,7392,INPUT)", "nClass": "nn", "sts": 20787 }
+    "dd41e5de": { "sig": "Kl(32,7392,INPUT)", "nClass": "nn", "sts": 20787 },
+    "d7b06172": { "sig": "nC(8,1544,INPUT)", "nClass": "kl", "sts": 20788, "aliases": ["cfc42089"] }
   }
 }
