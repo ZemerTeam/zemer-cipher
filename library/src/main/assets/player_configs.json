@@ -674,6 +674,7 @@
     "144d6b91": { "sig": "Ea(8,1544,INPUT)", "nClass": "Ca", "sts": 20788, "aliases": ["74513560"] },
     "05692067": { "sig": "Ea(8,1544,INPUT)", "nClass": "Ca", "sts": 20788 },
     "5602c895": { "sig": "kl(8,1544,INPUT)", "nClass": "jl", "sts": 20788, "aliases": ["2250cb79"] },
-    "821a0167": { "sig": "kl(8,1544,INPUT)", "nClass": "jl", "sts": 20788 }
+    "821a0167": { "sig": "kl(8,1544,INPUT)", "nClass": "jl", "sts": 20788 },
+    "378d9bb2": { "sig": "mn(26,8738,INPUT)", "nClass": "wn", "sts": 20789, "aliases": ["e671cd2d"] }
   }
 }
