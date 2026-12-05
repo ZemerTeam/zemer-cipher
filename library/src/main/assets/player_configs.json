@@ -690,6 +690,7 @@
     "fa94eaa9": { "sig": "dEa(1,5671,INPUT)", "nClass": "li", "sts": 20790 },
     "9cd85630": { "sig": "dEa(1,5671,INPUT)", "nClass": "li", "sts": 20790 },
     "3661b2b3": { "sig": "dEa(1,5671,INPUT)", "nClass": "li", "sts": 20790 },
-    "8c8ccc68": { "sig": "dEa(1,5671,INPUT)", "nClass": "li", "sts": 20790 }
+    "8c8ccc68": { "sig": "dEa(1,5671,INPUT)", "nClass": "li", "sts": 20790 },
+    "4650dcd7": { "sig": "YR(16,278,INPUT)", "nClass": "Ou", "sts": 20791, "aliases": ["be5e899b"] }
   }
 }
