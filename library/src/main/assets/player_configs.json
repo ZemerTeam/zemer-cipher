@@ -694,6 +694,7 @@
     "4650dcd7": { "sig": "YR(16,278,INPUT)", "nClass": "Ou", "sts": 20791, "aliases": ["be5e899b"] },
     "65ba00d2": { "sig": "Pd(40,4051,INPUT)", "nClass": "mz", "sts": 20793, "aliases": ["e55db50d"] },
     "91407fd0": { "sig": "yv(40,4051,INPUT)", "nClass": "Yl", "sts": 20793, "aliases": ["044b8f9f"] },
-    "e3aec53f": { "sig": "yv(40,4051,INPUT)", "nClass": "Yl", "sts": 20793 }
+    "e3aec53f": { "sig": "yv(40,4051,INPUT)", "nClass": "Yl", "sts": 20793 },
+    "eee434ad": { "sig": "Dd(8,7473,INPUT)", "nClass": "Jw", "sts": 20794, "aliases": ["2b8b6d02"] }
   }
 }
