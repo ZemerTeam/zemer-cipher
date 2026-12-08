@@ -699,6 +699,7 @@
     "11d0f1cd": { "sig": "Dd(8,7473,INPUT)", "nClass": "Jw", "sts": 20794 },
     "c4d36791": { "sig": "Dd(8,7473,INPUT)", "nClass": "Jw", "sts": 20794 },
     "2555525c": { "sig": "Dd(8,7473,INPUT)", "nClass": "Jw", "sts": 20794 },
-    "98ec7f09": { "sig": "Dd(8,7473,INPUT)", "nClass": "Jw", "sts": 20794 }
+    "98ec7f09": { "sig": "Dd(8,7473,INPUT)", "nClass": "Jw", "sts": 20794 },
+    "b1b8fc03": { "sig": "xh(8,7473,INPUT)", "nClass": "Ll", "sts": 20794, "aliases": ["6d022bd7"] }
   }
 }
