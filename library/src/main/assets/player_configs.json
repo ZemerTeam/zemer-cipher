@@ -713,6 +713,7 @@
     "4a6d8a57": { "sig": "io(8,3275,INPUT)", "nClass": "hx", "sts": 20796 },
     "860fcedd": { "sig": "io(8,3275,INPUT)", "nClass": "hx", "sts": 20796 },
     "fab9d203": { "sig": "fm(8,3275,INPUT)", "nClass": "Xo", "sts": 20796, "aliases": ["8241ad7e"] },
-    "6a2b8527": { "sig": "fm(8,3275,INPUT)", "nClass": "Xo", "sts": 20796 }
+    "6a2b8527": { "sig": "fm(8,3275,INPUT)", "nClass": "Xo", "sts": 20796 },
+    "041337ee": { "sig": "fm(8,3275,INPUT)", "nClass": "Xo", "sts": 20796, "aliases": ["1ab0ca96"] }
   }
 }
