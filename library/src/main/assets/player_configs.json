@@ -726,6 +726,7 @@
     "6ec13a02": { "sig": "$h(19,6687,INPUT)", "nClass": "Zh", "sts": 20798, "aliases": ["64f585ca"] },
     "75013312": { "sig": "Zj(19,6687,INPUT)", "nClass": "Yj", "sts": 20798, "aliases": ["6f46a3e1"] },
     "1bc42161": { "sig": "yb(9,4898,INPUT)", "nClass": "wb", "sts": 20800, "aliases": ["40d9f448"] },
-    "fa0822aa": { "sig": "yb(9,4898,INPUT)", "nClass": "wb", "sts": 20800 }
+    "fa0822aa": { "sig": "yb(9,4898,INPUT)", "nClass": "wb", "sts": 20800 },
+    "80893c8e": { "sig": "Al(1,4046,INPUT)", "nClass": "$d", "sts": 20801, "aliases": ["c6798a6f"] }
   }
 }
