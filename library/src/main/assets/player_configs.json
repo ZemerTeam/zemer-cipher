@@ -744,6 +744,7 @@
     "1c69a13d": { "sig": "yC(1,1941,INPUT)", "nClass": "tz", "sts": 20802 },
     "f0922d86": { "sig": "dE(1,1941,INPUT)", "nClass": "YL", "sts": 20802, "aliases": ["14219953"] },
     "bf5d5f5b": { "sig": "Zk(1,1941,INPUT)", "nClass": "ur", "sts": 20802, "aliases": ["aabf66bb"] },
-    "07b7697b": { "sig": "Uq(1,1941,INPUT)", "nClass": "Tq", "sts": 20802, "aliases": ["40cfe472"] }
+    "07b7697b": { "sig": "Uq(1,1941,INPUT)", "nClass": "Tq", "sts": 20802, "aliases": ["40cfe472"] },
+    "adc1f0ef": { "sig": "Zk(1,1941,INPUT)", "nClass": "ur", "sts": 20802 }
   }
 }
