@@ -747,6 +747,7 @@
     "07b7697b": { "sig": "Uq(1,1941,INPUT)", "nClass": "Tq", "sts": 20802, "aliases": ["40cfe472"] },
     "adc1f0ef": { "sig": "Zk(1,1941,INPUT)", "nClass": "ur", "sts": 20802 },
     "20880b4f": { "sig": "bc(10,6440,INPUT)", "nClass": "ow", "sts": 20804, "aliases": ["67fe11e9"] },
-    "66d10d13": { "sig": "bc(10,6440,INPUT)", "nClass": "ow", "sts": 20804 }
+    "66d10d13": { "sig": "bc(10,6440,INPUT)", "nClass": "ow", "sts": 20804 },
+    "ed902d6e": { "sig": "bc(10,6440,INPUT)", "nClass": "ow", "sts": 20804 }
   }
 }
