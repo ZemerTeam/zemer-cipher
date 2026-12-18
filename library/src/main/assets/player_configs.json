@@ -752,6 +752,7 @@
     "60e8e7c3": { "sig": "Af(10,6440,INPUT)", "nClass": "Sp", "sts": 20804, "aliases": ["6aea12a5"] },
     "e03ac44d": { "sig": "Zk(1,1941,INPUT)", "nClass": "ur", "sts": 20802 },
     "5149525c": { "sig": "Af(10,6440,INPUT)", "nClass": "Sp", "sts": 20804, "aliases": ["0870b2fa"] },
-    "8cf5a9b2": { "sig": "Mf(10,6440,INPUT)", "nClass": "fq", "sts": 20804, "aliases": ["4d4301ad"] }
+    "8cf5a9b2": { "sig": "Mf(10,6440,INPUT)", "nClass": "fq", "sts": 20804, "aliases": ["4d4301ad"] },
+    "d61253e6": { "sig": "jj(20,4176,INPUT)", "nClass": "Id", "sts": 20805, "aliases": ["03e5cd56"] }
   }
 }
