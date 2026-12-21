@@ -760,6 +760,7 @@
     "042c769e": { "sig": "ge(20,4176,INPUT)", "nClass": "kc", "sts": 20805, "aliases": ["063c3559"] },
     "acae4f3e": { "sig": "Ff(4,8173,INPUT)", "nClass": "Ef", "sts": 20807, "aliases": ["c50f75a6"] },
     "5464bf06": { "sig": "os(75,4645,INPUT)", "nClass": "WB", "sts": 20808, "aliases": ["7412d5ad"] },
-    "6d9b0e69": { "sig": "os(75,4645,INPUT)", "nClass": "WB", "sts": 20808 }
+    "6d9b0e69": { "sig": "os(75,4645,INPUT)", "nClass": "WB", "sts": 20808 },
+    "a883461d": { "sig": "os(75,4645,INPUT)", "nClass": "WB", "sts": 20808, "aliases": ["554fb3fe"] }
   }
 }
