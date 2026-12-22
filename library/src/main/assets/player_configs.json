@@ -761,6 +761,7 @@
     "acae4f3e": { "sig": "Ff(4,8173,INPUT)", "nClass": "Ef", "sts": 20807, "aliases": ["c50f75a6"] },
     "5464bf06": { "sig": "os(75,4645,INPUT)", "nClass": "WB", "sts": 20808, "aliases": ["7412d5ad"] },
     "6d9b0e69": { "sig": "os(75,4645,INPUT)", "nClass": "WB", "sts": 20808 },
-    "a883461d": { "sig": "os(75,4645,INPUT)", "nClass": "WB", "sts": 20808, "aliases": ["554fb3fe"] }
+    "a883461d": { "sig": "os(75,4645,INPUT)", "nClass": "WB", "sts": 20808, "aliases": ["554fb3fe"] },
+    "9f3f2c89": { "sig": "os(75,4645,INPUT)", "nClass": "WB", "sts": 20808 }
   }
 }
