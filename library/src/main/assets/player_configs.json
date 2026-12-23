@@ -768,6 +768,7 @@
     "b5cfe977": { "sig": "Us(24,7494,INPUT)", "nClass": "Dz", "sts": 20809, "aliases": ["62d99657"] },
     "e6537f6a": { "sig": "Us(24,7494,INPUT)", "nClass": "Dz", "sts": 20809 },
     "ab79ccdd": { "sig": "Us(24,7494,INPUT)", "nClass": "Dz", "sts": 20809 },
-    "93d51050": { "sig": "Us(24,7494,INPUT)", "nClass": "Dz", "sts": 20809 }
+    "93d51050": { "sig": "Us(24,7494,INPUT)", "nClass": "Dz", "sts": 20809 },
+    "e526b3b6": { "sig": "jk(24,7494,INPUT)", "nClass": "rf", "sts": 20809, "aliases": ["3634b3b4"] }
   }
 }
